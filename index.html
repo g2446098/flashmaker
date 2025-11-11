@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FlashMaster</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>📚 FlashMaster</h1>
+
+  <!-- カード -->
+  <div id="card">
+    <div class="inner" id="card-inner">
+      <div class="front" id="front">apple</div>
+      <div class="back" id="back">りんご</div>
+    </div>
+  </div>
+
+  <!-- ボタン -->
+  <div id="buttons">
+    <button id="know-btn">できた</button>
+    <button id="dontknow-btn">できない</button>
+    <button id="next-btn">次へ</button>
+  </div>
+
+  <!-- カード追加フォーム -->
+  <div id="add-card">
+    <label>表（英語）</label>
+    <input type="text" id="front-input" placeholder="例：apple">
+    <label>裏（意味）</label>
+    <input type="text" id="back-input" placeholder="例：りんご">
+    <button id="save-btn">カードを追加</button>
+  </div>
+
+  <div id="status"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
